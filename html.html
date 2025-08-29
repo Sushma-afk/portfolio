@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML - Full Stack Development</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assests/Images/fevicon.png" type="image/x-icon">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+
+    <style>
+      body { background: #f9f9f9; font-family: Arial, sans-serif; }
+      .navbar-brand img { width: 50px; margin-right: 10px; }
+
+      .hero { background: linear-gradient(135deg, #4facfe, #00f2fe); color: white; padding: 60px 20px; text-align: center; border-bottom-left-radius: 30px; border-bottom-right-radius: 30px; }
+      .hero h1 { font-size: 3.2rem; font-weight: bold; animation: shake 2s infinite; margin-bottom: 0.3rem; }
+      .hero p { font-size: 1.1rem; opacity: 0.95; margin-bottom: 1rem; }
+
+      .section-box { background: white; padding: 30px; margin: 30px auto; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+      h2 { font-weight: 800; margin-bottom: 15px; color: #001f3f; }
+      p { font-size: 1.08rem; color: #033663; line-height: 1.7; }
+      ul li { font-size: 1.03rem; color: #ff6600; font-weight: 600; margin-bottom: 8px; }
+      .code-box { background: #1e1e1e; color: #00ff88; padding: 15px; border-radius: 10px; font-family: monospace; box-shadow: inset 0 0 8px rgba(0,0,0,0.25); margin-bottom: 20px; white-space: pre-wrap; }
+      .example-box { background: #ffe4ec; padding: 22px; border-radius: 10px; text-align: center; margin-bottom: 20px; }
+      .example-box h3 { font-size: 1.8rem; margin-bottom: 0.4rem; color: #001f3f; }
+      footer { background: #222; color: #bbb; text-align: center; padding: 20px; margin-top: 40px; border-top-left-radius: 10px; border-top-right-radius: 10px; }
+      footer a { color: #fff; text-decoration: none; }
+
+      @keyframes shake {
+        0% { transform: translate(1px, 1px) rotate(0deg); }
+        25% { transform: translate(-1px, 2px) rotate(-1deg); }
+        50% { transform: translate(1px, -1px) rotate(1deg); }
+        75% { transform: translate(-1px, 2px) rotate(-1deg); }
+        100% { transform: translate(1px, 1px) rotate(0deg); }
+      }
+
+      @media (max-width: 576px) {
+        .hero h1 { font-size: 2.2rem; }
+        .section-box { padding: 18px; margin: 18px 12px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="assests/Images/logo.png" alt="Logo"> Portfolio
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+            <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+            <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+            <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+            <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="margin-top:70px;">
+      <h1>🌐 Introduction to HTML</h1>
+      <p>The backbone of every website — structure, semantics & accessibility.</p>
+    </section>
+
+    <!-- Sections: Definition, Importance, Structure, Elements, Example, Advantages/Limitations, Real-Life Uses, Conclusion -->
+    <div class="container section-box">
+      <h2>What is HTML?</h2>
+      <p>HTML (HyperText Markup Language) is the <strong>core building block of the web</strong>, used to define the structure and organization of web content. It allows developers to create headings, paragraphs, links, images, forms, tables, and multimedia elements in a standardized format that browsers can interpret. By combining HTML with CSS for styling and JavaScript for interactivity, websites become visually appealing, accessible, and responsive across devices. Moreover, semantic HTML enhances search engine optimization (SEO) and accessibility, ensuring content is meaningful for both users and assistive technologies.</p>
+    </div>
+
+    <div class="container section-box">
+      <h2>Why is HTML Important?</h2>
+      <ul>
+        <li>Provides the <strong>foundation</strong> of all web pages (structure & meaning).</li>
+        <li>Universally supported by all web browsers and devices.</li>
+        <li>Works together with CSS and JavaScript for responsive and interactive sites.</li>
+        <li>Semantic HTML improves accessibility (screen readers) and SEO (search engines).</li>
+      </ul>
+    </div>
+
+    <div class="container section-box">
+      <h2>Basic HTML Page Structure</h2>
+      <div class="code-box">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="en"&gt;<br>
+  &lt;head&gt;<br>
+    &lt;meta charset="utf-8"&gt;<br>
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;<br>
+    &lt;title&gt;My First Webpage&lt;/title&gt;<br>
+  &lt;/head&gt;<br>
+  &lt;body&gt;<br>
+    &lt;h1&gt;Hello World!&lt;/h1&gt;<br>
+    &lt;p&gt;This is my first HTML page.&lt;/p&gt;<br>
+  &lt;/body&gt;<br>
+&lt;/html&gt;
+      </div>
+    </div>
+
+    <div class="container section-box">
+      <h2>Important HTML Elements</h2>
+      <ul>
+        <li>&lt;h1&gt; to &lt;h6&gt;: Headings define content hierarchy.</li>
+        <li>&lt;p&gt;: Paragraphs for textual content.</li>
+        <li>&lt;a&gt;: Hyperlinks to navigate between pages or external sites.</li>
+        <li>&lt;img&gt;: Images to display visual content (use <code>alt</code> for accessibility).</li>
+        <li>&lt;ul&gt;/&lt;ol&gt;: Lists to organize items.</li>
+        <li>&lt;div&gt;: Generic container for layout or grouping content.</li>
+        <li>&lt;form&gt;: Collects user input with &lt;input&gt;, &lt;textarea&gt;, &lt;button&gt;.</li>
+      </ul>
+    </div>
+
+    <div class="container section-box">
+      <h2>Example</h2>
+      <div class="code-box">
+&lt;h1&gt;Welcome to My Website&lt;/h1&gt;<br>
+&lt;p&gt;This is an example paragraph showing HTML structure.&lt;/p&gt;<br>
+&lt;a href="#"&gt;&lt;button&gt;Click Me&lt;/button&gt;&lt;/a&gt;
+      </div>
+      <div class="example-box">
+        <h3>Live Preview</h3>
+        <p><strong>Welcome to My Website</strong></p>
+        <p>This is an example paragraph showing HTML structure.</p>
+        <a href="#" class="btn btn-custom">Click Me</a>
+      </div>
+    </div>
+
+    <div class="container section-box">
+      <h2>Advantages & Limitations</h2>
+      <h5>Advantages:</h5>
+      <ul>
+        <li>Simple and easy to learn for beginners.</li>
+        <li>Works across all browsers and devices.</li>
+        <li>Essential for SEO and accessibility when using semantic elements.</li>
+      </ul>
+      <h5>Limitations:</h5>
+      <ul>
+        <li>Cannot create dynamic behavior alone; requires JavaScript.</li>
+        <li>Presentation and styling require CSS.</li>
+        <li>Limited for complex applications without additional frameworks.</li>
+      </ul>
+    </div>
+
+    <div class="container section-box">
+      <h2>Real-Life Uses</h2>
+      <p>HTML is used to build websites like blogs, e-commerce platforms, dashboards, educational portals, personal portfolios, and web applications. It forms the backbone for CSS, JavaScript, and full-stack development.</p>
+    </div>
+
+    <div class="container section-box">
+      <h2>Conclusion</h2>
+      <p><strong>In Conclusion,</strong> HTML serves as the foundation of modern web development, providing both structure and meaning to digital content. Mastering HTML is essential for creating accessible, well-organized, and SEO-friendly websites, while also enabling seamless integration with CSS and JavaScript to build interactive, responsive web applications. A strong understanding of HTML empowers developers to craft efficient, maintainable, and user-centric web experiences that meet the demands of today’s digital landscape.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>All &copy; rights reserved @ 2025 | Powered by <strong>Susma Poudel</strong></p>
+      <div>
+        <i class="fab fa-facebook-f mx-2"></i>
+        <i class="fab fa-twitter mx-2"></i>
+        <i class="fab fa-linkedin-in mx-2"></i>
+        <i class="fab fa-instagram mx-2"></i>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.6.0/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.min.js"></script>
+  </body>
+</html>

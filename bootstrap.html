@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Full Stack Development's portfolio to provide details about Front End and Back End technologies"/>
+    <meta name="keywords" content="Full Stack Development, HTML, CSS, Bootstrap, Javascript, Portfolio">
+    <meta name="author" content="Sushma Poudel">
+    <meta name="copyright" content="Copyright © 2025"/>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="asset/images/fevicon.png" type="image/x-icon" title="Atom">
+    
+    <title>Bootstrap - Portfolio</title>
+
+    <style>
+        /* General body styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Heading with gradient and shake animation */
+        .title-section h1 {
+            background: linear-gradient(to right, lightgreen, skyblue);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+            animation: shake 2s infinite;
+        }
+
+        @keyframes shake {
+            0% { transform: translateX(0px); }
+            25% { transform: translateX(-3px); }
+            50% { transform: translateX(3px); }
+            75% { transform: translateX(-3px); }
+            100% { transform: translateX(0px); }
+        }
+
+        /* Card styling */
+        .bs-card {
+            border: 2px solid #28a745;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 3px 3px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            background-color: #fff;
+        }
+
+        .bs-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 5px 5px 25px rgba(0,0,0,0.2);
+        }
+
+        .bs-card h3 {
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+
+        .bs-card p {
+            color: #333;
+        }
+
+        /* Top move button */
+        .top-move {
+            position: fixed;
+            right: 20px;
+            bottom: 50px;
+            z-index: 100;
+            background: #28a745;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            display: none;
+        }
+
+        .top-move a {
+            color: white;
+            display: block;
+            line-height: 60px;
+        }
+
+        /* Footer styles */
+        footer {
+            background-color: #222;
+            color: #fff;
+        }
+
+        footer a {
+            color: #ffc107;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar start -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger fixed-top fs-5">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-4 fw-bold" href="#">
+      <img src="assests/Images/logo.png" alt="" width="60" class="rounded"> Portfolio
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Navbar End -->
+
+<!-- Title section -->
+<div class="title-section text-center py-5" style="margin-top: 70px;">
+    <h1>Bootstrap</h1>
+    <p>Learn Bootstrap for responsive, modern, and professional web design.</p>
+</div>
+
+<!-- Content section -->
+<div class="container py-5">
+    <div class="row">
+        <!-- Bootstrap Definition -->
+        <div class="col-md-6">
+            <div class="bs-card">
+                <h3>What is Bootstrap?</h3>
+                <p><strong>Bootstrap</strong> is a widely used front-end framework that empowers developers to create responsive, mobile-first, and visually consistent web pages. By providing a pre-defined set of CSS and JavaScript components such as buttons, cards, forms, navigation bars, and modals, Bootstrap simplifies and accelerates the development process. Its modular design allows developers to customize layouts while maintaining a professional look across different devices. Essentially, Bootstrap bridges the gap between design and functionality, enabling developers to focus on content and usability without worrying about compatibility or responsiveness.</p>
+            </div>
+        </div>
+        <!-- Importance -->
+        <div class="col-md-6">
+            <div class="bs-card">
+                <h3>Importance of Bootstrap</h3>
+                <p>Bootstrap is invaluable in modern web development for several reasons. It ensures consistent and uniform design across web pages, reduces development time with ready-made components, and eliminates common cross-browser compatibility issues. Its responsive grid system and utility classes make designing layouts that adapt seamlessly to desktops, tablets, and mobiles straightforward. Additionally, beginners benefit from its gentle learning curve, while professionals can accelerate production and maintain scalability. Using Bootstrap, developers can focus on enhancing user experience while ensuring their websites are visually appealing, accessible, and functional.</p>
+            </div>
+        </div>
+        <!-- Components -->
+        <div class="col-md-6">
+            <div class="bs-card">
+                <h3>Bootstrap Components</h3>
+                <p>Bootstrap provides a wide variety of pre-built components that simplify website creation. These include <strong>buttons</strong>, <strong>cards</strong>, <strong>navbars</strong>, <strong>forms</strong>, <strong>alerts</strong>, <strong>modals</strong>, <strong>carousels</strong>, and more. Each component is fully responsive and can be easily customized through classes, allowing developers to create complex, professional layouts efficiently. These ready-made components save development time and ensure consistency in design and functionality across the entire website.</p>
+            </div>
+        </div>
+        <!-- Grid system -->
+        <div class="col-md-6">
+            <div class="bs-card">
+                <h3>Bootstrap Grid System</h3>
+                <p>The <strong>Bootstrap Grid System</strong> divides a page into 12 columns, enabling developers to create responsive and flexible layouts effortlessly. Rows and columns can be combined to design complex page structures, while responsive classes automatically adjust the layout according to device screen size. This system allows precise control over spacing, alignment, and component placement, making it essential for professional, mobile-first web development.</p>
+            </div>
+        </div>
+        <!-- Responsive Design -->
+        <div class="col-md-6">
+            <div class="bs-card">
+                <h3>Responsive Design</h3>
+                <p>Bootstrap emphasizes <strong>responsive design</strong> to ensure websites look and function beautifully across devices of different screen sizes. Using media queries and built-in responsive classes, Bootstrap allows elements such as navigation bars, grids, and images to resize automatically. This adaptability improves user experience, accessibility, and engagement, while eliminating the need to write custom CSS for multiple devices. It guarantees that a website remains functional, visually appealing, and professional on desktops, tablets, and smartphones.</p>
+            </div>
+        </div>
+        <!-- Example -->
+        <div class="col-md-6">
+            <div class="bs-card">
+                <h3>Example: Buttons & Cards</h3>
+                <p>Here are examples of Bootstrap components in action:</p>
+                <button class="btn btn-success me-2 mb-2">Success Button</button>
+                <button class="btn btn-warning me-2 mb-2">Warning Button</button>
+                <div class="card mt-3" style="width: 18rem;">
+                  <img src="assests/Images/bootstrap.png" class="card-img-top" alt="Example Image">
+                  <div class="card-body">
+                    <h5 class="card-title">Card Title</h5>
+                    <p class="card-text">This example demonstrates the usage of a card component using Bootstrap’s ready-made styles.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                  </div>
+                </div>
+            </div>
+        </div>
+        <!-- Conclusion -->
+        <div class="col-md-12">
+            <div class="bs-card">
+                <h3>Conclusion</h3>
+                <p><strong>In Conclusion,</strong> Bootstrap is a powerful and essential framework for modern web development. By combining pre-built responsive components, a flexible grid system, and utility classes, it enables developers to create visually appealing, functional, and professional websites quickly. Bootstrap not only saves time and effort but also ensures consistency and accessibility across devices. Mastering Bootstrap equips developers with the ability to build mobile-first, responsive designs efficiently, making it a cornerstone skill for both beginners and experienced web developers seeking to deliver high-quality digital experiences.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Move to top button -->
+<div class="top-move" id="move-top">
+    <a href="#"><i class="fa fa-angle-up"></i></a>
+</div>
+
+<!-- Footer -->
+<footer class="pt-5">
+    <div class="container text-center text-md-left">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase">Portfolio</h5>
+                <p>All &copy; right reserved @ 2025 | Powered by Sushma Poudel</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase">Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="fullstack.html">Full Stack</a></li>
+                    <li><a href="html.html">HTML</a></li>
+                    <li><a href="css.html">CSS</a></li>
+                    <li><a href="bootstrap.html">Bootstrap</a></li>
+                    <li><a href="js.html">JavaScript</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase">Follow Me</h5>
+                <a href="#"><i class="fab fa-facebook-f me-3"></i></a>
+                <a href="#"><i class="fab fa-twitter me-3"></i></a>
+                <a href="#"><i class="fab fa-google-plus-g me-3"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in me-3"></i></a>
+                <a href="#"><i class="fab fa-instagram me-3"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.6.0/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+
+<script>
+    // Show "Move to Top" button after scrolling 150px
+    $(window).scroll(function() {
+        if ($(this).scrollTop() > 150) {
+            $('#move-top').fadeIn();
+        } else {
+            $('#move-top').fadeOut();
+        }
+    });
+
+    // Smooth scroll to top
+    $('#move-top a').click(function(e){
+        e.preventDefault();
+        $('html, body').animate({scrollTop: 0}, '300');
+    });
+</script>
+
+</body>
+</html>
